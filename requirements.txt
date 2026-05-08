@@ -1,0 +1,19 @@
+# Core data handling
+pandas>=1.5.0
+numpy>=1.23.0
+
+# NLP
+nltk>=3.8.0
+
+# Machine learning & feature extraction
+scikit-learn>=1.2.0
+
+# Word embeddings
+gensim>=4.3.0
+
+# Web app (Milestone 2)
+flask>=2.3.0
+
+# Notebook environment
+jupyter>=1.0.0
+ipykernel>=6.0.0
